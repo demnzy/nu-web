@@ -1896,10 +1896,68 @@ body.nav-open {
   line-height: 0;
 }
 
-.app-window-body img {
+.app-window-body img,
+.app-window-body video {
   width: 100%;
   height: auto;
   display: block;
+}
+
+.app-window-badge-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: rgba(16, 185, 129, 0.14);
+  color: #0f766e;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.app-window-badge-live::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.22);
+}
+
+.demo-showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  align-items: start;
+}
+
+.demo-showcase-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.demo-showcase-caption h3 {
+  font-size: 1.15rem;
+  margin: 0 0 6px;
+  color: var(--text-main);
+}
+
+.demo-showcase-caption p {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  margin: 0;
+  color: var(--text-muted);
+}
+
+@media (max-width: 900px) {
+  .demo-showcase-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
 }
 
 /* ── ALTERNATING PILLAR ROWS (Clean, Sleek, Mobile-First) ──────────────── */
