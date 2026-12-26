@@ -468,6 +468,9 @@ body.nav-open {
 .mobile-drawer-cta {
   padding-top: 14px;
   border-top: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 /* Toast Notification Utility */
@@ -1451,10 +1454,94 @@ body.nav-open {
 }
 
 .nav-signin-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   font-weight: 600;
   font-size: 0.9rem;
   color: var(--text-heading);
   padding: 8px 12px;
+  border-radius: var(--radius-md);
+  white-space: nowrap;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.nav-signin-link:hover {
+  color: var(--primary);
+  background-color: var(--primary-tint);
+}
+
+/* ─── WEB PORTAL CALLOUT ─── */
+.portal-callout {
+  margin-top: 28px;
+  background: var(--surface, #ffffff);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.portal-callout-body {
+  max-width: 640px;
+}
+
+.portal-callout-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.portal-callout-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.portal-callout h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.portal-callout p {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.portal-callout-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.portal-callout-note {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.btn-banner-outline {
+  background: transparent;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.btn-banner-outline:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.65);
+  color: #ffffff !important;
 }
 
 /* ─── RESPONSIVE BREAKPOINTS ─── */
@@ -1497,6 +1584,15 @@ body.nav-open {
   .pricing-grid,
   .offline-flow-grid {
     grid-template-columns: 1fr;
+  }
+
+  .portal-callout {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .portal-callout-action {
+    align-items: flex-start;
   }
 
   .site-footer-top {
@@ -1654,8 +1750,22 @@ body.nav-open {
     flex-shrink: 0;
     white-space: nowrap;
   }
+
+  .portal-callout {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px 20px;
+    gap: 18px;
+  }
+
+  .portal-callout-action {
+    align-items: flex-start;
     width: 100%;
-    padding: 12px 20px;
+  }
+
+  .portal-callout-action .btn {
+    width: 100%;
+    justify-content: center;
   }
 
   .hero-proof {
@@ -2693,6 +2803,10 @@ body.modal-lock {
 
 .modal-option-icon.amber {
   background: linear-gradient(135deg, #f59e0b, var(--accent-dark));
+}
+
+.modal-option-icon.web {
+  background: linear-gradient(135deg, #0f766e, #115e59);
 }
 
 .modal-option-text {

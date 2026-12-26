@@ -294,6 +294,10 @@
     document.querySelectorAll('.modal-option-btn').forEach(function (btn) {
       btn.addEventListener('click', function (e) {
         var platform = btn.getAttribute('data-platform') || (btn.textContent.indexOf('Android') !== -1 ? 'Android' : 'Windows');
+        if (platform === 'Web' || btn.getAttribute('target') === '_blank') {
+          window.closeDownloadModal();
+          return;
+        }
         var href = btn.getAttribute('href');
         triggerDownloadFlow(platform, href, false);
       });

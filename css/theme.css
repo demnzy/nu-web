@@ -52,7 +52,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 .section-kicker.amber { background: none; border-color: transparent; border-left-color: var(--accent); }
 
 /* Cards: hairline borders, border-colour hover instead of floating lift */
-.stakeholder-feature-card, .spotlight-box, .offline-flow-card, .download-card, .pricing-card,
+.stakeholder-feature-card, .spotlight-box, .offline-flow-card, .portal-callout, .download-card, .pricing-card,
 .faq-row, .faq-item, .gallery-card, .spare-feature-card, .dl-card, .perk-card {
   background: var(--surface);
   box-shadow: none;
